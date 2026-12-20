@@ -1,0 +1,10 @@
+Variable_name	Value
+Aborted_clients	3
+Aborted_connects	12
+Connection_errors_max_connections	0
+Connections	20450
+Max_used_connections	38
+Max_used_connections_time	2026-12-18 10:15:02
+Threads_connected	6
+Threads_running	2
+Uptime	432000

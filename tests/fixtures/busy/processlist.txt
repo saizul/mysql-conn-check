@@ -1,0 +1,132 @@
+Id	User	Host	db	Command	Time	State	Info
+5	event_scheduler	localhost	NULL	Daemon	864000	Waiting on empty queue	NULL
+1001	wp_shop	10.0.0.12:40000	shop_db	Sleep	300		NULL
+1002	wp_shop	10.0.0.12:40001	shop_db	Sleep	397		NULL
+1003	wp_shop	10.0.0.12:40002	shop_db	Sleep	494		NULL
+1004	wp_shop	10.0.0.12:40003	shop_db	Sleep	591		NULL
+1005	wp_shop	10.0.0.12:40004	shop_db	Sleep	688		NULL
+1006	wp_shop	10.0.0.12:40005	shop_db	Sleep	785		NULL
+1007	wp_shop	10.0.0.12:40006	shop_db	Sleep	882		NULL
+1008	wp_shop	10.0.0.12:40007	shop_db	Sleep	979		NULL
+1009	wp_shop	10.0.0.12:40008	shop_db	Sleep	1076		NULL
+1010	wp_shop	10.0.0.12:40009	shop_db	Sleep	1173		NULL
+1011	wp_shop	10.0.0.12:40010	shop_db	Sleep	1270		NULL
+1012	wp_shop	10.0.0.12:40011	shop_db	Sleep	1367		NULL
+1013	wp_shop	10.0.0.12:40012	shop_db	Sleep	1464		NULL
+1014	wp_shop	10.0.0.12:40013	shop_db	Sleep	1561		NULL
+1015	wp_shop	10.0.0.12:40014	shop_db	Sleep	1658		NULL
+1016	wp_shop	10.0.0.12:40015	shop_db	Sleep	1755		NULL
+1017	wp_shop	10.0.0.12:40016	shop_db	Sleep	1852		NULL
+1018	wp_shop	10.0.0.12:40017	shop_db	Sleep	1949		NULL
+1019	wp_shop	10.0.0.12:40018	shop_db	Sleep	2046		NULL
+1020	wp_shop	10.0.0.12:40019	shop_db	Sleep	2143		NULL
+1021	wp_shop	10.0.0.12:40020	shop_db	Sleep	2240		NULL
+1022	wp_shop	10.0.0.12:40021	shop_db	Sleep	2337		NULL
+1023	wp_shop	10.0.0.12:40022	shop_db	Sleep	2434		NULL
+1024	wp_shop	10.0.0.12:40023	shop_db	Sleep	2531		NULL
+1025	wp_shop	10.0.0.12:40024	shop_db	Sleep	2628		NULL
+1026	wp_shop	10.0.0.12:40025	shop_db	Sleep	2725		NULL
+1027	wp_shop	10.0.0.12:40026	shop_db	Sleep	2822		NULL
+1028	wp_shop	10.0.0.12:40027	shop_db	Sleep	2919		NULL
+1029	wp_shop	10.0.0.12:40028	shop_db	Sleep	3016		NULL
+1030	wp_shop	10.0.0.12:40029	shop_db	Sleep	3113		NULL
+1031	wp_shop	10.0.0.12:40030	shop_db	Sleep	3210		NULL
+1032	wp_shop	10.0.0.12:40031	shop_db	Sleep	3307		NULL
+1033	wp_shop	10.0.0.12:40032	shop_db	Sleep	3404		NULL
+1034	wp_shop	10.0.0.12:40033	shop_db	Sleep	3501		NULL
+1035	wp_shop	10.0.0.12:40034	shop_db	Sleep	3598		NULL
+1036	wp_shop	10.0.0.12:40035	shop_db	Sleep	3695		NULL
+1037	wp_shop	10.0.0.12:40036	shop_db	Sleep	3792		NULL
+1038	wp_shop	10.0.0.12:40037	shop_db	Sleep	3889		NULL
+1039	wp_shop	10.0.0.12:40038	shop_db	Sleep	3986		NULL
+1040	wp_shop	10.0.0.12:40039	shop_db	Sleep	4083		NULL
+1041	wp_shop	10.0.0.12:40040	shop_db	Sleep	4180		NULL
+1042	wp_shop	10.0.0.12:40041	shop_db	Sleep	4277		NULL
+1043	wp_shop	10.0.0.12:40042	shop_db	Sleep	4374		NULL
+1044	wp_shop	10.0.0.12:40043	shop_db	Sleep	4471		NULL
+1045	wp_shop	10.0.0.12:40044	shop_db	Sleep	4568		NULL
+1046	wp_shop	10.0.0.12:40045	shop_db	Sleep	4665		NULL
+1047	wp_shop	10.0.0.12:40046	shop_db	Sleep	4762		NULL
+1048	wp_shop	10.0.0.12:40047	shop_db	Sleep	4859		NULL
+1049	wp_shop	10.0.0.12:40048	shop_db	Sleep	4956		NULL
+1050	wp_shop	10.0.0.12:40049	shop_db	Sleep	5053		NULL
+1051	wp_shop	10.0.0.12:40050	shop_db	Sleep	5150		NULL
+1052	wp_shop	10.0.0.12:40051	shop_db	Sleep	5247		NULL
+1053	wp_shop	10.0.0.12:40052	shop_db	Sleep	5344		NULL
+1054	wp_shop	10.0.0.12:40053	shop_db	Sleep	5441		NULL
+1055	wp_shop	10.0.0.12:40054	shop_db	Sleep	5538		NULL
+1056	wp_shop	10.0.0.12:40055	shop_db	Sleep	5635		NULL
+1057	wp_shop	10.0.0.12:40056	shop_db	Sleep	5732		NULL
+1058	wp_shop	10.0.0.12:40057	shop_db	Sleep	5829		NULL
+1059	wp_shop	10.0.0.12:40058	shop_db	Sleep	5926		NULL
+1060	wp_shop	10.0.0.12:40059	shop_db	Sleep	6023		NULL
+1061	wp_shop	10.0.0.12:40060	shop_db	Sleep	6120		NULL
+1062	wp_shop	10.0.0.12:40061	shop_db	Sleep	6217		NULL
+1063	wp_shop	10.0.0.12:40062	shop_db	Sleep	6314		NULL
+1064	wp_shop	10.0.0.12:40063	shop_db	Sleep	6411		NULL
+1065	wp_shop	10.0.0.12:40064	shop_db	Sleep	6508		NULL
+1066	wp_shop	10.0.0.12:40065	shop_db	Sleep	6605		NULL
+1067	wp_shop	10.0.0.12:40066	shop_db	Sleep	6702		NULL
+1068	wp_shop	10.0.0.12:40067	shop_db	Sleep	6799		NULL
+1069	wp_shop	10.0.0.12:40068	shop_db	Sleep	6896		NULL
+1070	wp_shop	10.0.0.12:40069	shop_db	Sleep	6993		NULL
+1071	wp_shop	10.0.0.12:40070	shop_db	Sleep	7090		NULL
+1072	wp_shop	10.0.0.12:40071	shop_db	Sleep	7187		NULL
+1073	wp_shop	10.0.0.12:40072	shop_db	Sleep	7284		NULL
+1074	wp_shop	10.0.0.12:40073	shop_db	Sleep	7381		NULL
+1075	wp_shop	10.0.0.12:40074	shop_db	Sleep	7478		NULL
+1076	wp_shop	10.0.0.12:40075	shop_db	Sleep	7575		NULL
+1077	wp_shop	10.0.0.12:40076	shop_db	Sleep	7672		NULL
+1078	wp_shop	10.0.0.12:40077	shop_db	Sleep	7769		NULL
+1079	wp_shop	10.0.0.12:40078	shop_db	Sleep	7866		NULL
+1080	wp_shop	10.0.0.12:40079	shop_db	Sleep	7963		NULL
+1081	wp_shop	10.0.0.12:40080	shop_db	Sleep	8060		NULL
+1082	wp_shop	10.0.0.12:40081	shop_db	Sleep	8157		NULL
+1083	wp_shop	10.0.0.12:40082	shop_db	Sleep	8254		NULL
+1084	wp_shop	10.0.0.12:40083	shop_db	Sleep	8351		NULL
+1085	wp_shop	10.0.0.12:40084	shop_db	Sleep	8448		NULL
+1086	wp_shop	10.0.0.12:40085	shop_db	Sleep	8545		NULL
+1087	wp_shop	10.0.0.12:40086	shop_db	Sleep	8642		NULL
+1088	wp_shop	10.0.0.12:40087	shop_db	Sleep	8739		NULL
+1089	wp_shop	10.0.0.12:40088	shop_db	Sleep	8836		NULL
+1090	wp_shop	10.0.0.12:40089	shop_db	Sleep	8933		NULL
+1091	wp_shop	10.0.0.12:40090	shop_db	Sleep	9030		NULL
+1092	wp_shop	10.0.0.12:40091	shop_db	Sleep	9127		NULL
+1093	wp_shop	10.0.0.12:40092	shop_db	Sleep	9224		NULL
+1094	wp_shop	10.0.0.12:40093	shop_db	Sleep	9321		NULL
+1095	wp_shop	10.0.0.12:40094	shop_db	Sleep	9418		NULL
+1096	wp_shop	10.0.0.12:40095	shop_db	Sleep	9515		NULL
+1097	wp_blog	localhost	blog_db	Sleep	2		NULL
+1098	wp_blog	localhost	blog_db	Sleep	3		NULL
+1099	wp_blog	localhost	blog_db	Sleep	4		NULL
+1100	wp_blog	localhost	blog_db	Sleep	5		NULL
+1101	wp_blog	localhost	blog_db	Sleep	6		NULL
+1102	wp_blog	localhost	blog_db	Sleep	7		NULL
+1103	wp_blog	localhost	blog_db	Sleep	8		NULL
+1104	wp_blog	localhost	blog_db	Sleep	9		NULL
+1105	wp_blog	localhost	blog_db	Sleep	10		NULL
+1106	wp_blog	localhost	blog_db	Sleep	11		NULL
+1107	wp_blog	localhost	blog_db	Sleep	12		NULL
+1108	wp_blog	localhost	blog_db	Sleep	13		NULL
+1109	wp_blog	localhost	blog_db	Sleep	14		NULL
+1110	wp_blog	localhost	blog_db	Sleep	15		NULL
+1111	wp_blog	localhost	blog_db	Sleep	16		NULL
+1112	wp_blog	localhost	blog_db	Sleep	17		NULL
+1113	wp_blog	localhost	blog_db	Sleep	18		NULL
+1114	wp_blog	localhost	blog_db	Sleep	19		NULL
+1115	reports	10.0.0.30:51544	shop_db	Query	412	Sending data	SELECT o.ID, SUM(m.meta_value) FROM wp_posts o JOIN wp_postmeta m ON m.post_id = o.ID GROUP BY o.ID
+1116	wp_shop	10.0.0.12:41000	shop_db	Query	38	Waiting for table metadata lock	ALTER TABLE wp_wc_orders ADD INDEX idx_status (status)
+1117	wp_shop	10.0.0.12:41001	shop_db	Query	37	Waiting for table metadata lock	SELECT * FROM wp_wc_orders WHERE id = 9001
+1118	wp_shop	10.0.0.12:41002	shop_db	Query	36	Waiting for table metadata lock	SELECT * FROM wp_wc_orders WHERE id = 9002
+1119	wp_shop	10.0.0.12:41003	shop_db	Query	35	Waiting for table metadata lock	SELECT * FROM wp_wc_orders WHERE id = 9003
+1120	wp_shop	10.0.0.12:41004	shop_db	Query	34	Waiting for table metadata lock	SELECT * FROM wp_wc_orders WHERE id = 9004
+1121	wp_shop	10.0.0.12:41005	shop_db	Query	33	Waiting for table metadata lock	SELECT * FROM wp_wc_orders WHERE id = 9005
+1122	wp_blog	localhost	blog_db	Query	0	executing	SELECT option_value FROM wp_options
+1123	wp_blog	localhost	blog_db	Query	0	executing	SELECT option_value FROM wp_options
+1124	wp_blog	localhost	blog_db	Query	0	executing	SELECT option_value FROM wp_options
+1125	wp_blog	localhost	blog_db	Query	0	executing	SELECT option_value FROM wp_options
+1126	wp_blog	localhost	blog_db	Query	0	executing	SELECT option_value FROM wp_options
+1127	wp_blog	localhost	blog_db	Query	0	executing	SELECT option_value FROM wp_options
+1128	wp_blog	localhost	blog_db	Query	0	executing	SELECT option_value FROM wp_options
+1129	wp_blog	localhost	blog_db	Query	0	executing	SELECT option_value FROM wp_options
+1130	root	localhost	NULL	Query	0	init	SHOW FULL PROCESSLIST

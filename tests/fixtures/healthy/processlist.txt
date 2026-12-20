@@ -1,0 +1,8 @@
++----+-------------+-----------+--------+---------+------+---------------------+-----------------------+----------+
+| Id | User        | Host      | db     | Command | Time | State               | Info                  | Progress |
++----+-------------+-----------+--------+---------+------+---------------------+-----------------------+----------+
+|  1 | system user |           | NULL   | Daemon  | NULL | InnoDB purge worker | NULL                  |    0.000 |
+| 41 | app         | localhost | app_db | Sleep   |    3 |                     | NULL                  |    0.000 |
+| 42 | app         | localhost | app_db | Query   |    0 | starting            | SELECT 'a|b' AS x     |    0.000 |
+| 43 | root        | localhost | NULL   | Query   |    0 | starting            | SHOW FULL PROCESSLIST |    0.000 |
++----+-------------+-----------+--------+---------+------+---------------------+-----------------------+----------+

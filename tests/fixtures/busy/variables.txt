@@ -1,0 +1,17 @@
+Variable_name	Value
+binlog_cache_size	32768
+innodb_buffer_pool_size	2147483648
+innodb_log_buffer_size	16777216
+interactive_timeout	28800
+join_buffer_size	262144
+key_buffer_size	8388608
+max_connections	151
+max_heap_table_size	16777216
+max_user_connections	0
+read_buffer_size	131072
+read_rnd_buffer_size	262144
+sort_buffer_size	262144
+thread_stack	1048576
+tmp_table_size	16777216
+version	8.0.40-0ubuntu0.24.04.1
+wait_timeout	28800

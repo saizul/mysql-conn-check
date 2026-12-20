@@ -1,0 +1,73 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mysql-conn-check"
+version = "0.1.0"
+description = "Explain and fix MySQL / MariaDB ERROR 1040 Too many connections from saved server output: peak vs max_connections, idle and long connections, memory per connection and PHP-FPM workers. Read-only."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Saizul Amin" }]
+keywords = ["mysql", "mariadb", "too-many-connections", "error-1040", "max-connections", "wait-timeout", "php-fpm", "wordpress", "performance", "devops"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "Operating System :: POSIX",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Environment :: Console",
+    "Topic :: Database",
+    "Topic :: System :: Systems Administration",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6", "mypy>=1.10", "build>=1.0"]
+
+[project.urls]
+Homepage = "https://github.com/saizul/mysql-conn-check"
+Issues = "https://github.com/saizul/mysql-conn-check/issues"
+Changelog = "https://github.com/saizul/mysql-conn-check/blob/main/CHANGELOG.md"
+Author = "https://saizul.com/"
+
+[project.scripts]
+mysql-conn-check = "mysql_conn_check.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+mysql_conn_check = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "C4", "RUF", "S"]
+ignore = ["S101", "S603", "S607", "S310", "RUF001"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S103", "S105", "S106", "S108", "B023", "E501"]
+"examples/*" = ["S103", "S104", "S105", "S108"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["mysql_conn_check", "conftest"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+files = ["src/mysql_conn_check"]

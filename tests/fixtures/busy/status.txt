@@ -1,0 +1,15 @@
++-----------------------------------+---------------------+
+| Variable_name                     | Value               |
++-----------------------------------+---------------------+
+| Aborted_clients                   | 1840                |
+| Aborted_connects                  | 2210                |
+| Connection_errors_max_connections | 37                  |
+| Connections                       | 61422               |
+| Max_used_connections              | 152                 |
+| Max_used_connections_time         | 2026-12-19 21:04:11 |
+| Threads_cached                    | 8                   |
+| Threads_connected                 | 131                 |
+| Threads_created                   | 4120                |
+| Threads_running                   | 9                   |
+| Uptime                            | 864000              |
++-----------------------------------+---------------------+
